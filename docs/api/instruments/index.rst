@@ -52,6 +52,7 @@ Instruments by manufacturer:
    kepco/index
    keysight/index
    koheron/index
+   korad/index
    kuhneelectronic/index
    lakeshore/index
    lecroy/index
